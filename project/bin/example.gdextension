@@ -51,7 +51,7 @@ android.arm64.double.debug = "./android/libEXTENSION-NAME.android.template_debug
 android.arm64.single.release = "./android/libEXTENSION-NAME.android.template_release.arm64.so"
 android.arm64.double.release = "./android/libEXTENSION-NAME.android.template_release.arm64.double.so"
 
-web.wasm32.single.debug = "./web/libEXTENSION-NAME.web.template_debug.wasm32.nothreads.wasm"
-web.wasm32.double.debug = "./web/libEXTENSION-NAME.web.template_debug.wasm32.double.nothreads.wasm"
-web.wasm32.single.release = "./web/libEXTENSION-NAME.web.template_release.wasm32.nothreads.wasm"
-web.wasm32.double.release = "./web/libEXTENSION-NAME.web.template_release.wasm32.double.nothreads.wasm"
+web.wasm32.single.debug = "./web/libEXTENSION-NAME.web.template_debug.wasm32.wasm"
+web.wasm32.double.debug = "./web/libEXTENSION-NAME.web.template_debug.wasm32.double.wasm"
+web.wasm32.single.release = "./web/libEXTENSION-NAME.web.template_release.wasm32.wasm"
+web.wasm32.double.release = "./web/libEXTENSION-NAME.web.template_release.wasm32.double.wasm"
