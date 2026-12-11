@@ -1,5 +1,7 @@
 #include "example_class.h"
 
+#pragma optimize( "", off )
+
 void ExampleClass::_bind_methods() {
 	godot::ClassDB::bind_method(D_METHOD("print_type", "variant"), &ExampleClass::print_type);
 }
